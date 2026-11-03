@@ -438,5 +438,15 @@
             { "artist": "Pink Floyd", "album": "The Dark Side of The Moon", "cover": "./assets/albumart/pink floyd - the dark side of the moon.jpg" },
             { "artist": "Third Eye Blind", "album": "Third Eye Blind", "cover": "./assets/albumart/third eye blind - third eye blind.jpg" }
         ]
+    },
+    {
+        "month": "October 2026",
+        "albums": [
+            { "artist": "Rush", "album": "Signals", "cover": "./assets/albumart/rush - signals.webp" },
+            { "artist": "Breaking Benjamin", "album": "Dear Agony", "cover": "./assets/albumart/breaking benjamin - dear agony.jpg" },
+            { "artist": "Rush", "album": "Counterparts", "cover": "./assets/albumart/rush - counterparts.jpg" },
+            { "artist": "The Grateful Dead", "album": "Workingman's Dead", "cover": "./assets/albumart/the grateful dead - workingmans dead.jpg" },
+            { "artist": "Creed", "album": "Human Clay", "cover": "./assets/albumart/creed - human clay.jpg" }
+        ]
     }
 ]
