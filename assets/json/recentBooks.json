@@ -1102,5 +1102,37 @@
         "monthread": "October",
         "yearread": "2026",
         "cover": "/assets/books/carrie.webp"
+    },
+    {
+        "name":"Gods From Outer Space",
+        "author": "Erich Von Däniken",
+        "year": "1969",
+        "monthread": "November",
+        "yearread": "2026",
+        "cover": "/assets/books/godsfromouterspace.webp"
+    },
+    {
+        "name":"Crime and Punishment",
+        "author": "Fyodor Dostoevsky",
+        "year": "1866",
+        "monthread": "November",
+        "yearread": "2026",
+        "cover": "/assets/books/crimeandpunishment.webp"
+    },
+    {
+        "name":"Not Quite Dead Yet",
+        "author": "Holly Jackson",
+        "year": "2025",
+        "monthread": "November",
+        "yearread": "2026",
+        "cover": "/assets/books/notquitedeadyet.webp"
+    },
+    {
+        "name":"The Long ARM of Gil Hamilton",
+        "author": "Larry Niven",
+        "year": "1976",
+        "monthread": "November",
+        "yearread": "2026",
+        "cover": "/assets/books/thelongarmofgilhamilton.webp"
     }
 ]

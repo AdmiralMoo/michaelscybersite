@@ -9,721 +9,961 @@
             "albumname": "Short N Sweet",
             "albumartist": "Sabrina Carpenter",
             "listencount": 19,
-            "time": 41342.48
+            "time": 41342.48,
+            "year": "2024",
+            "genre": "Pop"
         },
         "The Clash/The Clash": {
             "albumname": "The Clash",
             "albumartist": "The Clash",
             "listencount": 17,
-            "time": 44426.66666666667
+            "time": 44426.66666666667,
+            "year": "1977",
+            "genre": "Punk"
         },
         "Pink Floyd/The Dark Side Of The Moon": {
             "albumname": "The Dark Side Of The Moon",
             "albumartist": "Pink Floyd",
             "listencount": 14,
-            "time": 36081.73333333334
+            "time": 36081.73333333334,
+            "year": "1973",
+            "genre": "Progressive Rock"
         },
         "Rush/Moving Pictures": {
             "albumname": "Moving Pictures",
             "albumartist": "Rush",
             "listencount": 14,
-            "time": 33712.933333333334
+            "time": 33712.933333333334,
+            "year": "1981",
+            "genre": "Progressive Rock"
         },
         "Johann Strauss Ii/An Der Schonen Blauen Donau": {
             "albumname": "An Der Schonen Blauen Donau",
             "albumartist": "Johann Strauss Ii",
             "listencount": 8,
-            "time": 24240.0
+            "time": 24240.0,
+            "year": "",
+            "genre": ""
         },
         "The Killers/Pressure Machine": {
             "albumname": "Pressure Machine",
             "albumartist": "The Killers",
             "listencount": 7,
-            "time": 21574.746666666666
+            "time": 21574.746666666666,
+            "year": "2021",
+            "genre": "Heartland Rock"
         },
         "King Crimson/In The Court Of The Crimson King": {
             "albumname": "In The Court Of The Crimson King",
             "albumartist": "King Crimson",
             "listencount": 7,
-            "time": 18441.92
+            "time": 18441.92,
+            "year": "1969",
+            "genre": "Progressive Rock"
         },
         "Billy Joel/52Nd Street": {
             "albumname": "52Nd Street",
             "albumartist": "Billy Joel",
             "listencount": 7,
-            "time": 16998.333333333336
+            "time": 16998.333333333336,
+            "year": "1978",
+            "genre": "Pop Rock"
         },
         "Yes/90125": {
             "albumname": "90125",
             "albumartist": "Yes",
             "listencount": 7,
-            "time": 18792.666666666664
+            "time": 18792.666666666664,
+            "year": "1983",
+            "genre": "Progressive Pop"
         },
         "Pink Floyd/Wish You Were Here": {
             "albumname": "Wish You Were Here",
             "albumartist": "Pink Floyd",
             "listencount": 5,
-            "time": 13272.0
+            "time": 13272.0,
+            "year": "1975",
+            "genre": "Progressive Rock"
         },
         "The Grateful Dead/Workingmans Dead": {
             "albumname": "Workingmans Dead",
             "albumartist": "The Grateful Dead",
             "listencount": 5,
-            "time": 10762.8
+            "time": 10762.8,
+            "year": "1970",
+            "genre": "Folk Rock"
         },
         "Prince And The Revolution/Purple Rain": {
             "albumname": "Purple Rain",
             "albumartist": "Prince And The Revolution",
             "listencount": 5,
-            "time": 13160.333333333332
+            "time": 13160.333333333332,
+            "year": "1984",
+            "genre": "Pop Rock"
         },
         "Joy Division/Closer": {
             "albumname": "Closer",
             "albumartist": "Joy Division",
             "listencount": 5,
-            "time": 13298.466666666665
+            "time": 13298.466666666665,
+            "year": "1980",
+            "genre": "Post-Punk"
         },
         "Nine Inch Nails/Broken": {
             "albumname": "Broken",
             "albumartist": "Nine Inch Nails",
             "listencount": 5,
-            "time": 9481.133333333333
+            "time": 9481.133333333333,
+            "year": "1992",
+            "genre": "Industrial Rock"
         },
         "Nine Inch Nails/Hesitation Marks": {
             "albumname": "Hesitation Marks",
             "albumartist": "Nine Inch Nails",
             "listencount": 5,
-            "time": 18586.133333333335
+            "time": 18586.133333333335,
+            "year": "2013",
+            "genre": "Industrial Metal"
         },
         "Filter/Short Bus": {
             "albumname": "Short Bus",
             "albumartist": "Filter",
             "listencount": 5,
-            "time": 13814.666666666668
+            "time": 13814.666666666668,
+            "year": "1995",
+            "genre": "Industrial Rock"
         },
         "Nine Inch Nails/With Teeth": {
             "albumname": "With Teeth",
             "albumartist": "Nine Inch Nails",
             "listencount": 4,
-            "time": 13464.053333333333
+            "time": 13464.053333333333,
+            "year": "2005",
+            "genre": "Industrial Rock"
         },
         "Led Zeppelin/Houses Of The Holy": {
             "albumname": "Houses Of The Holy",
             "albumartist": "Led Zeppelin",
             "listencount": 4,
-            "time": 9814.133333333333
+            "time": 9814.133333333333,
+            "year": "1973",
+            "genre": "Progressive Rock"
         },
         "Alice In Chains/Black Gives Way To Blue": {
             "albumname": "Black Gives Way To Blue",
             "albumartist": "Alice In Chains",
             "listencount": 4,
-            "time": 13030.666666666666
+            "time": 13030.666666666666,
+            "year": "2009",
+            "genre": "Grunge"
         },
         "Nine Inch Nails/Add Violence": {
             "albumname": "Add Violence",
             "albumartist": "Nine Inch Nails",
             "listencount": 4,
-            "time": 6540.8533333333335
+            "time": 6540.8533333333335,
+            "year": "2017",
+            "genre": "Industrial Rock"
         },
         "Nine Inch Nails/Pretty Hate Machine": {
             "albumname": "Pretty Hate Machine",
             "albumartist": "Nine Inch Nails",
             "listencount": 4,
-            "time": 11708.0
+            "time": 11708.0,
+            "year": "1989",
+            "genre": "Industrial Rock"
         },
         "Rammstein/Herzeleid": {
             "albumname": "Herzeleid",
             "albumartist": "Rammstein",
             "listencount": 4,
-            "time": 11893.6
+            "time": 11893.6,
+            "year": "1995",
+            "genre": "Industrial Metal"
         },
         "Creedence Clearwater Revival/Willy And The Poor Boys": {
             "albumname": "Willy And The Poor Boys",
             "albumartist": "Creedence Clearwater Revival",
             "listencount": 3,
-            "time": 6306.655782312926
+            "time": 6306.655782312926,
+            "year": "1969",
+            "genre": "Roots Rock"
         },
         "Frederic Chopin/Nocturnes": {
             "albumname": "Nocturnes",
             "albumartist": "Frederic Chopin",
             "listencount": 3,
-            "time": 12177.0
+            "time": 12177.0,
+            "year": "1985",
+            "genre": "Classical Romanticism"
         },
         "The Police/Synchronicity": {
             "albumname": "Synchronicity",
             "albumartist": "The Police",
             "listencount": 3,
-            "time": 8005.52
+            "time": 8005.52,
+            "year": "1983",
+            "genre": "New Wave"
         },
         "Supertramp/Breakfast In America": {
             "albumname": "Breakfast In America",
             "albumartist": "Supertramp",
             "listencount": 3,
-            "time": 8282.199999999999
+            "time": 8282.199999999999,
+            "year": "1983",
+            "genre": "Progressive Pop"
         },
         "Van Halen/Diver Down": {
             "albumname": "Diver Down",
             "albumartist": "Van Halen",
             "listencount": 3,
-            "time": 5668.08
+            "time": 5668.08,
+            "year": "1982",
+            "genre": "Hard Rock"
         },
         "Led Zeppelin/Led Zeppelin Iv": {
             "albumname": "Led Zeppelin Iv",
             "albumartist": "Led Zeppelin",
             "listencount": 3,
-            "time": 7670.88
+            "time": 7670.88,
+            "year": "1971",
+            "genre": "Hard Rock"
         },
         "The Rembrandts/Lp": {
             "albumname": "Lp",
             "albumartist": "The Rembrandts",
             "listencount": 3,
-            "time": 11196.800000000001
+            "time": 11196.800000000001,
+            "year": "1995",
+            "genre": "Pop Rock"
         },
         "Nine Inch Nails/The Downward Spiral": {
             "albumname": "The Downward Spiral",
             "albumartist": "Nine Inch Nails",
             "listencount": 3,
-            "time": 11726.279999999999
+            "time": 11726.279999999999,
+            "year": "1994",
+            "genre": "Industrial Rock"
         },
         "Babe Ruth/First Base": {
             "albumname": "First Base",
             "albumartist": "Babe Ruth",
             "listencount": 3,
-            "time": 7568.200000000001
+            "time": 7568.200000000001,
+            "year": "1973",
+            "genre": "Progressive Rock"
         },
         "Dire Straits/Brothers In Arms": {
             "albumname": "Brothers In Arms",
             "albumartist": "Dire Straits",
             "listencount": 3,
-            "time": 9945.48
+            "time": 9945.48,
+            "year": "1985",
+            "genre": "Blues Rock"
         },
         "Green Day/Saviors": {
             "albumname": "Saviors",
             "albumartist": "Green Day",
             "listencount": 3,
-            "time": 8288.0
+            "time": 8288.0,
+            "year": "2024",
+            "genre": "Punk Rock"
         },
         "Rush/2112": {
             "albumname": "2112",
             "albumartist": "Rush",
             "listencount": 3,
-            "time": 6997.48
+            "time": 6997.48,
+            "year": "1976",
+            "genre": "Progressive Rock"
         },
         "Mark Knopfler/Sailing To Philadelphia": {
             "albumname": "Sailing To Philadelphia",
             "albumartist": "Mark Knopfler",
             "listencount": 3,
-            "time": 10895.48
+            "time": 10895.48,
+            "year": "2000",
+            "genre": "Blues Rock"
         },
         "Hater/Hater": {
             "albumname": "Hater",
             "albumartist": "Hater",
             "listencount": 2,
-            "time": 3742.1866666666665
+            "time": 3742.1866666666665,
+            "year": "1993",
+            "genre": "Grunge"
         },
         "Fleetwood Mac/Rumours": {
             "albumname": "Rumours",
             "albumartist": "Fleetwood Mac",
             "listencount": 2,
-            "time": 4796.266666666666
+            "time": 4796.266666666666,
+            "year": "1977",
+            "genre": "Folk Rock"
         },
         "Green Day/Dookie": {
             "albumname": "Dookie",
             "albumartist": "Green Day",
             "listencount": 2,
-            "time": 4772.0
+            "time": 4772.0,
+            "year": "1994",
+            "genre": "Punk Rock"
         },
         "Rem/Automatic For The People": {
             "albumname": "Automatic For The People",
             "albumartist": "Rem",
             "listencount": 2,
-            "time": 5864.266666666666
+            "time": 5864.266666666666,
+            "year": "1992",
+            "genre": "Folk Rock"
         },
         "The Killers/Hot Fuss": {
             "albumname": "Hot Fuss",
             "albumartist": "The Killers",
             "listencount": 2,
-            "time": 6757.253333333333
+            "time": 6757.253333333333,
+            "year": "2005",
+            "genre": "Post-Punk Revival"
         },
         "The Tuesdays/The Tuesdays": {
             "albumname": "The Tuesdays",
             "albumartist": "The Tuesdays",
             "listencount": 2,
-            "time": 5350.266666666666
+            "time": 5350.266666666666,
+            "year": "1998",
+            "genre": "Power Pop"
         },
         "Pink Floyd/Animals": {
             "albumname": "Animals",
             "albumartist": "Pink Floyd",
             "listencount": 2,
-            "time": 5015.6
+            "time": 5015.6,
+            "year": "1977",
+            "genre": "Progressive Rock"
         },
         "Creed/Weathered": {
             "albumname": "Weathered",
             "albumartist": "Creed",
             "listencount": 2,
-            "time": 6010.586666666667
+            "time": 6010.586666666667,
+            "year": "2001",
+            "genre": "Post-Grunge"
         },
         "Rem/Lifes Rich Pageant": {
             "albumname": "Lifes Rich Pageant",
             "albumartist": "Rem",
             "listencount": 2,
-            "time": 4619.866666666667
+            "time": 4619.866666666667,
+            "year": "1986",
+            "genre": "Jangle Pop"
         },
         "Rob Zombie/Hellbilly Deluxe": {
             "albumname": "Hellbilly Deluxe",
             "albumartist": "Rob Zombie",
             "listencount": 2,
-            "time": 4619.6
+            "time": 4619.6,
+            "year": "1998",
+            "genre": "Industrial Metal"
         },
         "Led Zeppelin/Led Zeppelin Iii": {
             "albumname": "Led Zeppelin Iii",
             "albumartist": "Led Zeppelin",
             "listencount": 2,
-            "time": 5163.466666666666
+            "time": 5163.466666666666,
+            "year": "1970",
+            "genre": "Hard Rock"
         },
         "Alice In Chains/The Devil Put Dinosaurs Here": {
             "albumname": "The Devil Put Dinosaurs Here",
             "albumartist": "Alice In Chains",
             "listencount": 2,
-            "time": 8084.826666666667
+            "time": 8084.826666666667,
+            "year": "2013",
+            "genre": "Grunge"
         },
         "The Doors/The Doors": {
             "albumname": "The Doors",
             "albumartist": "The Doors",
             "listencount": 2,
-            "time": 5337.786666666667
+            "time": 5337.786666666667,
+            "year": "1967",
+            "genre": "Psychedelic Rock"
         },
         "The Bangles/Greatest Hits": {
             "albumname": "Greatest Hits",
             "albumartist": "The Bangles",
             "listencount": 2,
-            "time": 5810.0
+            "time": 5810.0,
+            "year": "1990",
+            "genre": "Pop"
         },
         "Various Artists/Saturday Night Fever The Original Movie Sound Track": {
             "albumname": "Saturday Night Fever The Original Movie Sound Track",
             "albumartist": "Various Artists",
             "listencount": 2,
-            "time": 9123.733333333334
+            "time": 9123.733333333334,
+            "year": "",
+            "genre": ""
         },
         "Supertramp/Crime Of The Century": {
             "albumname": "Crime Of The Century",
             "albumartist": "Supertramp",
             "listencount": 2,
-            "time": 5320.0
+            "time": 5320.0,
+            "year": "1974",
+            "genre": "Progressive Rock"
         },
         "Pink Floyd/The Division Bell": {
             "albumname": "The Division Bell",
             "albumartist": "Pink Floyd",
             "listencount": 2,
-            "time": 7982.0
+            "time": 7982.0,
+            "year": "1994",
+            "genre": "Progressive Rock"
         },
         "The Beach Boys/Summertime Fun Hits": {
             "albumname": "Summertime Fun Hits",
             "albumartist": "The Beach Boys",
             "listencount": 2,
-            "time": 3394.88
+            "time": 3394.88,
+            "year": "1990",
+            "genre": "Surf Rock"
         },
         "Motley Crue/Dr Feelgood": {
             "albumname": "Dr Feelgood",
             "albumartist": "Motley Crue",
             "listencount": 2,
-            "time": 5417.6
+            "time": 5417.6,
+            "year": "1989",
+            "genre": "Glam Metal"
         },
         "Van Halen/1984": {
             "albumname": "1984",
             "albumartist": "Van Halen",
             "listencount": 1,
-            "time": 2002.4
+            "time": 2002.4,
+            "year": "1984",
+            "genre": "Hard Rock"
         },
         "Nirvana/Mtv Unplugged In New York": {
             "albumname": "Mtv Unplugged In New York",
             "albumartist": "Nirvana",
             "listencount": 1,
-            "time": 3235.4666666666667
+            "time": 3235.4666666666667,
+            "year": "1994",
+            "genre": "Grunge"
         },
         "Bachman Turner Overdrive/Btos Greatest": {
             "albumname": "Btos Greatest",
             "albumartist": "Bachman Turner Overdrive",
             "listencount": 1,
-            "time": 3279.8933333333334
+            "time": 3279.8933333333334,
+            "year": "1981",
+            "genre": "Hard Rock"
         },
         "Soundgarden/Superunknown": {
             "albumname": "Superunknown",
             "albumartist": "Soundgarden",
             "listencount": 1,
-            "time": 4212.933333333333
+            "time": 4212.933333333333,
+            "year": "1994",
+            "genre": "Grunge"
         },
         "Alanis Morissette/Jagged Little Pill": {
             "albumname": "Jagged Little Pill",
             "albumartist": "Alanis Morissette",
             "listencount": 1,
-            "time": 3450.0933333333332
+            "time": 3450.0933333333332,
+            "year": "1995",
+            "genre": "Pop Rock"
         },
         "Skin Yard/Skin Yard": {
             "albumname": "Skin Yard",
             "albumartist": "Skin Yard",
             "listencount": 1,
-            "time": 3641.5733333333333
+            "time": 3641.5733333333333,
+            "year": "1986",
+            "genre": "Grunge"
         },
         "Alice In Chains/The Essential Alice In Chains": {
             "albumname": "The Essential Alice In Chains",
             "albumartist": "Alice In Chains",
             "listencount": 1,
-            "time": 7790.826666666667
+            "time": 7790.826666666667,
+            "year": "2006",
+            "genre": "Grunge"
         },
         "Paramore/After Laughter": {
             "albumname": "After Laughter",
             "albumartist": "Paramore",
             "listencount": 1,
-            "time": 2558.4933333333333
+            "time": 2558.4933333333333,
+            "year": "2017",
+            "genre": "Synth Pop"
         },
         "Alice In Chains/Facelift": {
             "albumname": "Facelift",
             "albumartist": "Alice In Chains",
             "listencount": 1,
-            "time": 3247.64
+            "time": 3247.64,
+            "year": "1990",
+            "genre": "Grunge"
         },
         "Taylor Swift/Lover": {
             "albumname": "Lover",
             "albumartist": "Taylor Swift",
             "listencount": 1,
-            "time": 3711.3866666666668
+            "time": 3711.3866666666668,
+            "year": "2019",
+            "genre": "Synth Pop"
         },
         "Wolfgang Amadeus Mozart/Eine Kleine Nachtmusik": {
             "albumname": "Eine Kleine Nachtmusik",
             "albumartist": "Wolfgang Amadeus Mozart",
             "listencount": 1,
-            "time": 1026.0
+            "time": 1026.0,
+            "year": "1995",
+            "genre": "Classical Romanticism"
         },
         "Hedley/Famous Last Words": {
             "albumname": "Famous Last Words",
             "albumartist": "Hedley",
             "listencount": 1,
-            "time": 2615.0266666666666
+            "time": 2615.0266666666666,
+            "year": "2007",
+            "genre": "Pop Punk"
         },
         "Counting Crows/August And Everything After": {
             "albumname": "August And Everything After",
             "albumartist": "Counting Crows",
             "listencount": 1,
-            "time": 3103.4
+            "time": 3103.4,
+            "year": "1993",
+            "genre": "Folk Rock"
         },
         "Creedence Clearwater Revival/Pendulum": {
             "albumname": "Pendulum",
             "albumartist": "Creedence Clearwater Revival",
             "listencount": 1,
-            "time": 2498.7333333333336
+            "time": 2498.7333333333336,
+            "year": "1970",
+            "genre": "Roots Rock"
         },
         "The All American Rejects/When The World Comes Down": {
             "albumname": "When The World Comes Down",
             "albumartist": "The All American Rejects",
             "listencount": 1,
-            "time": 2735.213333333333
+            "time": 2735.213333333333,
+            "year": "2008",
+            "genre": "Power Pop"
         },
         "Janes Addiction/Nothings Shocking": {
             "albumname": "Nothings Shocking",
             "albumartist": "Janes Addiction",
             "listencount": 1,
-            "time": 2727.0
+            "time": 2727.0,
+            "year": "1988",
+            "genre": "Alternative Rock"
         },
         "Fiona Apple/Tidal": {
             "albumname": "Tidal",
             "albumartist": "Fiona Apple",
             "listencount": 1,
-            "time": 3102.9733333333334
+            "time": 3102.9733333333334,
+            "year": "1996",
+            "genre": "Singer-Songwriter"
         },
         "Bruce Springsteen/Born In The Usa": {
             "albumname": "Born In The Usa",
             "albumartist": "Bruce Springsteen",
             "listencount": 1,
-            "time": 2813.866666666667
+            "time": 2813.866666666667,
+            "year": "1984",
+            "genre": "Pop Rock"
         },
         "The Smashing Pumpkins/Gish": {
             "albumname": "Gish",
             "albumartist": "The Smashing Pumpkins",
             "listencount": 1,
-            "time": 2780.0266666666666
+            "time": 2780.0266666666666,
+            "year": "1994",
+            "genre": "Grunge"
         },
         "Hootie And The Blowfish/Cracked Rear View": {
             "albumname": "Cracked Rear View",
             "albumartist": "Hootie And The Blowfish",
             "listencount": 1,
-            "time": 2803.7333333333336
+            "time": 2803.7333333333336,
+            "year": "1994",
+            "genre": "Pop Rock"
         },
         "The Smashing Pumpkins/Siamese Dream": {
             "albumname": "Siamese Dream",
             "albumartist": "The Smashing Pumpkins",
             "listencount": 1,
-            "time": 3735.8
+            "time": 3735.8,
+            "year": "1993",
+            "genre": "Grunge"
         },
         "Teenage Fanclub/Bandwagonesque": {
             "albumname": "Bandwagonesque",
             "albumartist": "Teenage Fanclub",
             "listencount": 1,
-            "time": 2574.96
+            "time": 2574.96,
+            "year": "1991",
+            "genre": "Power Pop"
         },
         "Sum 41/Chuck": {
             "albumname": "Chuck",
             "albumartist": "Sum 41",
             "listencount": 1,
-            "time": 2275.9866666666667
+            "time": 2275.9866666666667,
+            "year": "2004",
+            "genre": "Alternative Metal"
         },
         "Gruntruck/Push": {
             "albumname": "Push",
             "albumartist": "Gruntruck",
             "listencount": 1,
-            "time": 3226.9333333333334
+            "time": 3226.9333333333334,
+            "year": "1992",
+            "genre": "Grunge"
         },
         "Nirvana/Bleach": {
             "albumname": "Bleach",
             "albumartist": "Nirvana",
             "listencount": 1,
-            "time": 2563.2266666666665
+            "time": 2563.2266666666665,
+            "year": "1989",
+            "genre": "Grunge"
         },
         "Green Day/Kerplunk": {
             "albumname": "Kerplunk",
             "albumartist": "Green Day",
             "listencount": 1,
-            "time": 2535.0933333333332
+            "time": 2535.0933333333332,
+            "year": "1991",
+            "genre": "Punk Rock"
         },
         "Pink Floyd/Atom Heart Mother": {
             "albumname": "Atom Heart Mother",
             "albumartist": "Pink Floyd",
             "listencount": 1,
-            "time": 3126.0266666666666
+            "time": 3126.0266666666666,
+            "year": "1970",
+            "genre": "Progressive Rock"
         },
         "Boston/Boston": {
             "albumname": "Boston",
             "albumartist": "Boston",
             "listencount": 1,
-            "time": 2260.6266666666666
+            "time": 2260.6266666666666,
+            "year": "1976",
+            "genre": "Classic Rock"
         },
         "Nine Inch Nails/Bad Witch": {
             "albumname": "Bad Witch",
             "albumartist": "Nine Inch Nails",
             "listencount": 1,
-            "time": 1815.1333333333332
+            "time": 1815.1333333333332,
+            "year": "2018",
+            "genre": "Industrial Rock"
         },
         "Alice In Chains/Alice In Chains": {
             "albumname": "Alice In Chains",
             "albumartist": "Alice In Chains",
             "listencount": 1,
-            "time": 3893.746666666667
+            "time": 3893.746666666667,
+            "year": "1995",
+            "genre": "Grunge"
         },
         "Blind Melon/Blind Melon": {
             "albumname": "Blind Melon",
             "albumartist": "Blind Melon",
             "listencount": 1,
-            "time": 3324.0
+            "time": 3324.0,
+            "year": "1992",
+            "genre": "Grunge"
         },
         "The Smashing Pumpkins/Mellon Collie And The Infinite Sadness": {
             "albumname": "Mellon Collie And The Infinite Sadness",
             "albumartist": "The Smashing Pumpkins",
             "listencount": 1,
-            "time": 7311.413333333333
+            "time": 7311.413333333333,
+            "year": "1995",
+            "genre": "Alternative Rock"
         },
         "The Clash/Sandinista": {
             "albumname": "Sandinista",
             "albumartist": "The Clash",
             "listencount": 1,
-            "time": 8682.293333333333
+            "time": 8682.293333333333,
+            "year": "1980",
+            "genre": "Punk"
         },
         "Pink Floyd/The Wall": {
             "albumname": "The Wall",
             "albumartist": "Pink Floyd",
             "listencount": 1,
-            "time": 4886.266666666666
+            "time": 4886.266666666666,
+            "year": "1979",
+            "genre": "Progressive Rock"
         },
         "Billy Joel/An Innocent Man": {
             "albumname": "An Innocent Man",
             "albumartist": "Billy Joel",
             "listencount": 1,
-            "time": 2421.5333333333333
+            "time": 2421.5333333333333,
+            "year": "1983",
+            "genre": "Pop Rock"
         },
         "Deep Purple/Machine Head": {
             "albumname": "Machine Head",
             "albumartist": "Deep Purple",
             "listencount": 1,
-            "time": 2266.2
+            "time": 2266.2,
+            "year": "1972",
+            "genre": "Blues Rock"
         },
         "Violent Femmes/Violent Femmes": {
             "albumname": "Violent Femmes",
             "albumartist": "Violent Femmes",
             "listencount": 1,
-            "time": 2625.6666666666665
+            "time": 2625.6666666666665,
+            "year": "1983",
+            "genre": "Alternative Rock"
         },
         "Skin Yard/1000 Smiling Knuckles": {
             "albumname": "1000 Smiling Knuckles",
             "albumartist": "Skin Yard",
             "listencount": 1,
-            "time": 2081.866666666667
+            "time": 2081.866666666667,
+            "year": "1991",
+            "genre": "Grunge"
         },
         "Boston/Dont Look Back": {
             "albumname": "Dont Look Back",
             "albumartist": "Boston",
             "listencount": 1,
-            "time": 2033.5333333333333
+            "time": 2033.5333333333333,
+            "year": "1978",
+            "genre": "Classic Rock"
         },
         "Three Days Grace/One X": {
             "albumname": "One X",
             "albumartist": "Three Days Grace",
             "listencount": 1,
-            "time": 2625.9466666666667
+            "time": 2625.9466666666667,
+            "year": "2006",
+            "genre": "Post-Grunge"
         },
         "Acdc/Back In Black": {
             "albumname": "Back In Black",
             "albumartist": "Acdc",
             "listencount": 1,
-            "time": 2521.826666666667
+            "time": 2521.826666666667,
+            "year": "1980",
+            "genre": "Hard Rock"
         },
         "Metallica/And Justice For All": {
             "albumname": "And Justice For All",
             "albumartist": "Metallica",
             "listencount": 1,
-            "time": 3927.0
+            "time": 3927.0,
+            "year": "1988",
+            "genre": "Progressive Metal"
         },
         "Green Day/International Superhits": {
             "albumname": "International Superhits",
             "albumartist": "Green Day",
             "listencount": 1,
-            "time": 3643.56
+            "time": 3643.56,
+            "year": "2001",
+            "genre": "Punk Rock"
         },
         "Taylor Swift/Midnights": {
             "albumname": "Midnights",
             "albumartist": "Taylor Swift",
             "listencount": 1,
-            "time": 2648.346666666667
+            "time": 2648.346666666667,
+            "year": "2022",
+            "genre": "Synth Pop"
         },
         "Marcy Playground/Marcy Playground": {
             "albumname": "Marcy Playground",
             "albumartist": "Marcy Playground",
             "listencount": 1,
-            "time": 2078.693333333333
+            "time": 2078.693333333333,
+            "year": "1997",
+            "genre": "Alternative Rock"
         },
         "Afi/Sing The Sorrow": {
             "albumname": "Sing The Sorrow",
             "albumartist": "Afi",
             "listencount": 1,
-            "time": 3360.64
+            "time": 3360.64,
+            "year": "2003",
+            "genre": "Post-Hardcore"
         },
         "The Smashing Pumpkins/Lull": {
             "albumname": "Lull",
             "albumartist": "The Smashing Pumpkins",
             "listencount": 1,
-            "time": 858.3333333333334
+            "time": 858.3333333333334,
+            "year": "1991",
+            "genre": "Psychedelic Rock"
         },
         "Various Artists/Top Gun Original Motion Picture Soundtrack": {
             "albumname": "Top Gun Original Motion Picture Soundtrack",
             "albumartist": "Various Artists",
             "listencount": 1,
-            "time": 2324.36
+            "time": 2324.36,
+            "year": "",
+            "genre": ""
         },
         "Metallica/Kill Em All": {
             "albumname": "Kill Em All",
             "albumartist": "Metallica",
             "listencount": 1,
-            "time": 3077.826666666667
+            "time": 3077.826666666667,
+            "year": "1983",
+            "genre": "Thrash Metal"
         },
         "King Crimson/Islands": {
             "albumname": "Islands",
             "albumartist": "King Crimson",
             "listencount": 1,
-            "time": 2487.6933333333336
+            "time": 2487.6933333333336,
+            "year": "1971",
+            "genre": "Progressive Rock"
         },
         "Dire Straits/Love Over Gold": {
             "albumname": "Love Over Gold",
             "albumartist": "Dire Straits",
             "listencount": 1,
-            "time": 2467.6666666666665
+            "time": 2467.6666666666665,
+            "year": "1983",
+            "genre": "Progressive Rock"
         },
         "Nine Inch Nails/Year Zero": {
             "albumname": "Year Zero",
             "albumartist": "Nine Inch Nails",
             "listencount": 1,
-            "time": 3830.88
+            "time": 3830.88,
+            "year": "2007",
+            "genre": "Industrial Rock"
         },
         "Alice In Chains/Dirt": {
             "albumname": "Dirt",
             "albumartist": "Alice In Chains",
             "listencount": 1,
-            "time": 3453.866666666667
+            "time": 3453.866666666667,
+            "year": "1992",
+            "genre": "Grunge"
         },
         "Breaking Benjamin/Phobia": {
             "albumname": "Phobia",
             "albumartist": "Breaking Benjamin",
             "listencount": 1,
-            "time": 2616.6133333333332
+            "time": 2616.6133333333332,
+            "year": "2006",
+            "genre": "Alternative Metal"
         },
         "Alice In Chains/Jar Of Flies": {
             "albumname": "Jar Of Flies",
             "albumartist": "Alice In Chains",
             "listencount": 1,
-            "time": 1851.8
+            "time": 1851.8,
+            "year": "1994",
+            "genre": "Grunge"
         },
         "Dire Straits/Dire Straits": {
             "albumname": "Dire Straits",
             "albumartist": "Dire Straits",
             "listencount": 1,
-            "time": 2485.9333333333334
+            "time": 2485.9333333333334,
+            "year": "1978",
+            "genre": "Blues Rock"
         },
         "Afi/Decemberunderground": {
             "albumname": "Decemberunderground",
             "albumartist": "Afi",
             "listencount": 1,
-            "time": 2684.3733333333334
+            "time": 2684.3733333333334,
+            "year": "2006",
+            "genre": "Post-Hardcore"
         },
         "Rammstein/Sehnsucht": {
             "albumname": "Sehnsucht",
             "albumartist": "Rammstein",
             "listencount": 1,
-            "time": 2905.293333333333
+            "time": 2905.293333333333,
+            "year": "1997",
+            "genre": "Industrial Metal"
         },
         "Snow Patrol/Eyes Open": {
             "albumname": "Eyes Open",
             "albumartist": "Snow Patrol",
             "listencount": 1,
-            "time": 2705.36
+            "time": 2705.36,
+            "year": "2006",
+            "genre": "Power Pop"
         },
         "Nine Inch Nails/The Fragile": {
             "albumname": "The Fragile",
             "albumartist": "Nine Inch Nails",
             "listencount": 1,
-            "time": 6227.96
+            "time": 6227.96,
+            "year": "1999",
+            "genre": "Industrial Rock"
         },
         "Joy Division/Unknown Pleasures": {
             "albumname": "Unknown Pleasures",
             "albumartist": "Joy Division",
             "listencount": 1,
-            "time": 2365.6666666666665
+            "time": 2365.6666666666665,
+            "year": "1979",
+            "genre": "Post-Punk"
         },
         "Antonin Dvorak/Aus Der Neuen Welt": {
             "albumname": "Aus Der Neuen Welt",
             "albumartist": "Antonin Dvorak",
             "listencount": 1,
-            "time": 2552.7599999999998
+            "time": 2552.7599999999998,
+            "year": "",
+            "genre": ""
         },
         "Van Morrison/Moondance": {
             "albumname": "Moondance",
             "albumartist": "Van Morrison",
             "listencount": 1,
-            "time": 2354.4666666666667
+            "time": 2354.4666666666667,
+            "year": "1970",
+            "genre": "Folk Rock"
         },
         "Guns N Roses/Appetite For Destruction": {
             "albumname": "Appetite For Destruction",
             "albumartist": "Guns N Roses",
             "listencount": 1,
-            "time": 3228.8
+            "time": 3228.8,
+            "year": "1987",
+            "genre": "Glam Metal"
         },
         "Sergei Rachmaninov/Rhapsody On A Theme Of Paganini": {
             "albumname": "Rhapsody On A Theme Of Paganini",
             "albumartist": "Sergei Rachmaninov",
             "listencount": 1,
-            "time": 1411.0
+            "time": 1411.0,
+            "year": "",
+            "genre": ""
         },
         "Janes Addiction/Janes Addiction": {
             "albumname": "Janes Addiction",
             "albumartist": "Janes Addiction",
             "listencount": 1,
-            "time": 2401.7333333333336
+            "time": 2401.7333333333336,
+            "year": "1987",
+            "genre": "Alternative Rock"
         }
     }
 }
