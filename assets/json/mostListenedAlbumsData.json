@@ -448,5 +448,15 @@
             { "artist": "The Grateful Dead", "album": "Workingman's Dead", "cover": "./assets/albumart/the grateful dead - workingmans dead.jpg" },
             { "artist": "Creed", "album": "Human Clay", "cover": "./assets/albumart/creed - human clay.jpg" }
         ]
+    },
+    {
+        "month": "November 2026",
+        "albums": [
+            { "artist": "Rush", "album": "Signals", "cover": "./assets/albumart/rush - signals.webp" },
+            { "artist": "Yes", "album": "Talk", "cover": "./assets/albumart/yes - talk.webp" },
+            { "artist": "Tears For Fears", "album": "Songs From The Big Chair", "cover": "./assets/albumart/tears for fears - songs from the big chair.webp" },
+            { "artist": "Sum 41", "album": "Chuck", "cover": "./assets/albumart/sum 41 - chuck.jpg" },
+            { "artist": "Van Halen", "album": "5150", "cover": "./assets/albumart/van halen - 5150.jpg" }
+        ]
     }
 ]
