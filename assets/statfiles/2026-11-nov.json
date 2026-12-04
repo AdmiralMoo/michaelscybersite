@@ -3,7 +3,7 @@
     "description": "",
     "startdate": "2026/11/1",
     "enddate": "2026/11/30",
-    "totaltime": 807401.563446712,
+    "totaltime": 812879.0167800452,
     "albums": {
         "Rush/Signals": {
             "albumname": "Signals",
@@ -32,8 +32,8 @@
         "Yes/Talk": {
             "albumname": "Talk",
             "albumartist": "Yes",
-            "listencount": 9,
-            "time": 29713.8,
+            "listencount": 10,
+            "time": 33015.333333333336,
             "year": "1994",
             "genre": "Progressive Pop"
         },
@@ -348,6 +348,14 @@
             "time": 6490.72,
             "year": "2010",
             "genre": "Pop Rock"
+        },
+        "Sabrina Carpenter/Short N Sweet": {
+            "albumname": "Short N Sweet",
+            "albumartist": "Sabrina Carpenter",
+            "listencount": 2,
+            "time": 4351.84,
+            "year": "2024",
+            "genre": "Pop"
         },
         "Third Eye Blind/Third Eye Blind": {
             "albumname": "Third Eye Blind",
@@ -692,14 +700,6 @@
             "time": 2474.3733333333334,
             "year": "2000",
             "genre": "Folk Rock"
-        },
-        "Sabrina Carpenter/Short N Sweet": {
-            "albumname": "Short N Sweet",
-            "albumartist": "Sabrina Carpenter",
-            "listencount": 1,
-            "time": 2175.92,
-            "year": "2024",
-            "genre": "Pop"
         },
         "Marilyn Manson/Smells Like Children": {
             "albumname": "Smells Like Children",

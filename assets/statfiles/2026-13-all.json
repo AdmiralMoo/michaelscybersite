@@ -3,7 +3,7 @@
     "description": "Compiled from 11 monthly reports; 1 months missing",
     "startdate": "2026/01/01",
     "enddate": "2026/12/31",
-    "totaltime": 9920903.382018132,
+    "totaltime": 9926380.835351463,
     "albums": {
         "Eric Clapton/Slowhand": {
             "albumname": "Slowhand",
@@ -1056,8 +1056,8 @@
         "Sabrina Carpenter/Short N Sweet": {
             "albumname": "Short N Sweet",
             "albumartist": "Sabrina Carpenter",
-            "listencount": 4,
-            "time": 8703.68,
+            "listencount": 5,
+            "time": 10879.6,
             "year": "2024",
             "genre": "Pop"
         },
@@ -1360,8 +1360,8 @@
         "Yes/Talk": {
             "albumname": "Talk",
             "albumartist": "Yes",
-            "listencount": 64,
-            "time": 211298.13333333333,
+            "listencount": 65,
+            "time": 214599.6666666667,
             "year": "1994",
             "genre": "Progressive Pop"
         },

@@ -1134,5 +1134,13 @@
         "monthread": "November",
         "yearread": "2026",
         "cover": "/assets/books/thelongarmofgilhamilton.webp"
+    },
+    {
+        "name":"Concrete Island",
+        "author": "J.G. Ballard",
+        "year": "1974",
+        "monthread": "December",
+        "yearread": "2026",
+        "cover": "/assets/books/concreteisland.webp"
     }
 ]

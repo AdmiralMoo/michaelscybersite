@@ -3,7 +3,7 @@
     "description": "Compiled from 27 monthly reports",
     "startdate": "2024/09/01",
     "enddate": "2026/11/30",
-    "totaltime": 23061707.74541951,
+    "totaltime": 23067185.198752847,
     "albums": {
         "Nine Inch Nails/Broken": {
             "albumname": "Broken",
@@ -1544,8 +1544,8 @@
         "Sabrina Carpenter/Short N Sweet": {
             "albumname": "Short N Sweet",
             "albumartist": "Sabrina Carpenter",
-            "listencount": 64,
-            "time": 139258.88,
+            "listencount": 65,
+            "time": 141434.8,
             "year": "2024",
             "genre": "Pop"
         },
@@ -3608,8 +3608,8 @@
         "Yes/Talk": {
             "albumname": "Talk",
             "albumartist": "Yes",
-            "listencount": 64,
-            "time": 211298.13333333333,
+            "listencount": 65,
+            "time": 214599.6666666667,
             "year": "1994",
             "genre": "Progressive Pop"
         },
