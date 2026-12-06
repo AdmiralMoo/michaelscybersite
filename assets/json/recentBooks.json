@@ -1142,5 +1142,13 @@
         "monthread": "December",
         "yearread": "2026",
         "cover": "/assets/books/concreteisland.webp"
+    },
+    {
+        "name":"Green Hills of Africa",
+        "author": "Ernest Hemingway",
+        "year": "1935",
+        "monthread": "December",
+        "yearread": "2026",
+        "cover": "/assets/books/greenhillsofafrica.webp"
     }
 ]
