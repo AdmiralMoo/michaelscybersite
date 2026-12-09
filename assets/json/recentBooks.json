@@ -1150,5 +1150,29 @@
         "monthread": "December",
         "yearread": "2026",
         "cover": "/assets/books/greenhillsofafrica.webp"
+    },
+    {
+        "name":"The Hunger Games",
+        "author": "Suzanne Collins",
+        "year": "2008",
+        "monthread": "December",
+        "yearread": "2026",
+        "cover": "/assets/books/thehungergames.webp"
+    },
+    {
+        "name":"Catching Fire",
+        "author": "Suzanne Collins",
+        "year": "2009",
+        "monthread": "December",
+        "yearread": "2026",
+        "cover": "/assets/books/catchingfire.webp"
+    },
+    {
+        "name":"Mockingjay",
+        "author": "Suzanne Collins",
+        "year": "2010",
+        "monthread": "December",
+        "yearread": "2026",
+        "cover": "/assets/books/mockingjay.webp"
     }
 ]
