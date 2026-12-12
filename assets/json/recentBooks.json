@@ -1174,5 +1174,13 @@
         "monthread": "December",
         "yearread": "2026",
         "cover": "/assets/books/mockingjay.webp"
+    },
+    {
+        "name":"Sunrise on the Reaping",
+        "author": "Suzanne Collins",
+        "year": "2026",
+        "monthread": "December",
+        "yearread": "2026",
+        "cover": "/assets/books/sunriseonthereaping.webp"
     }
 ]
