@@ -1182,5 +1182,13 @@
         "monthread": "December",
         "yearread": "2026",
         "cover": "/assets/books/sunriseonthereaping.webp"
+    },
+    {
+        "name":"A Portrait of The Artist as a Young Man",
+        "author": "James Joyce",
+        "year": "1916",
+        "monthread": "December",
+        "yearread": "2026",
+        "cover": "/assets/books/portraitoftheartist.webp"
     }
 ]

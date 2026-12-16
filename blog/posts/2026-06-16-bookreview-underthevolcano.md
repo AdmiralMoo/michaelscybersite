@@ -10,7 +10,7 @@ tags:
 ---
 
 <div class="blog-image blog-image-med blog-image-right"><img src="/assets/books/underthevolcano.webp"><span>My copy of the book–a wonderful vintage Penguin Classic print from 1963. I love the way this print felt to read; old Penguin Classics are really something!</span></div>
-
+I would like to automate the process of turning Goodreads reviews into blog posts on my website. This will still have to be a somewhat manual process, but I think it'd be easier with a python script. I will need to have an input file with a review, date reviewed, and the review itself. I would like to auto generate a thumbnail/banner using just the book cover. 
 Going into this book, I didn’t really know what to expect. I picked it up at a bookstore because it was cheap and it had the Penguin logo on it—I felt an implicit trust for a publishing label which hasn’t failed me yet on blind buys. 
 
 It once again didn’t let me down. 
