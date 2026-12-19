@@ -1190,5 +1190,13 @@
         "monthread": "December",
         "yearread": "2026",
         "cover": "/assets/books/portraitoftheartist.webp"
+    },
+    {
+        "name":"The Sirens of Titan",
+        "author": "Kurt Vonnegut Jr.",
+        "year": "1959",
+        "monthread": "December",
+        "yearread": "2026",
+        "cover": "/assets/books/thesirensoftitan.webp"
     }
 ]
