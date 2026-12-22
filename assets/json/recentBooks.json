@@ -1198,5 +1198,13 @@
         "monthread": "December",
         "yearread": "2026",
         "cover": "/assets/books/thesirensoftitan.webp"
+    },
+    {
+        "name":"Destination: Void",
+        "author": "Frank Herbert",
+        "year": "1966",
+        "monthread": "December",
+        "yearread": "2026",
+        "cover": "/assets/books/destinationvoid.webp"
     }
 ]
