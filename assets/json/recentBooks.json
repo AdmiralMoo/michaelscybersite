@@ -1206,5 +1206,13 @@
         "monthread": "December",
         "yearread": "2026",
         "cover": "/assets/books/destinationvoid.webp"
+    },
+    {
+        "name":"The Little Demon",
+        "author": "Fyodor Sologub",
+        "year": "1905",
+        "monthread": "December",
+        "yearread": "2026",
+        "cover": "/assets/books/thelittledemon.webp"
     }
 ]
